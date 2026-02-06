@@ -1,0 +1,69 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+# Build output
+dist/
+build/
+.vite/
+/out/
+# Vite cache
+.cache/
+# TypeScript
+*.tsbuildinfo
+# Coverage
+coverage/
+.nyc_output/
+# Env files
+.env
+.env.*.local
+.env.local
+.env.development.local
+.env.test.local
+# Logs
+logs/
+*.log
+# Editor directories and files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+# Mac/Windows
+.DS_Store
+Thumbs.db
+# Jest
+/jest-cache/
+/jest-report/
+# ESLint cache
+.eslintcache
+# Parcel
+.cache
+.parcel-cache
+# Storybook
+.out/
+# OS generated files
+*.swp
+*~
+# Coverage and test reports
+coverage/
+# Misc
+*.tgz
+*.zip
+# Supabase local
+supabase/.cache/
+# Local dev containers
+.devcontainer/
+# Yarn PnP
+.pnp.cjs
+.pnp.js
+# Lockfiles (optional: keep if desired)
+# pnpm-lock.yaml
+# IDE local history
+.history/
+# Optional: ignore local build artifacts
+.vscode-test/
